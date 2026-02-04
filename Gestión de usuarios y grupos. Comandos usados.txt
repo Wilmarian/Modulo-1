@@ -1,25 +1,19 @@
-enable
-configure terminal
-banner motd # SOLO PERSONAL AUTORIZADO POR TU_NOMBRE #
-hostname SW-IZQUIERDA
-no ip domain-lookup
-enable secret CLASS
-service password-encryption
-line console 0
-password CISCO
-login
-exec-timeout 5 0
-exit
-line vty 0 15
-password CISCO
-login
-exec-timeout 5 0
-exit
-interface vlan 1
-ip address 172.30.70.2 255.255.255.0
-no shutdown
-exit
-end
-clock set 08:31:22 10 JUN 2025
-copy running-config startup-config
-show ip interface brief
+sudo adduser wilmarian
+sudo passwd wilmarian
+sudo usermod -aG wheel wilmarian
+sudo groupadd guest
+sudo adduser clase
+sudo passwd clase
+groups wilmarian
+groups diaz
+groups clase
+cat /etc/groups
+cat /etc/group
+sudo userdel -r clase
+cat /etc/group
+sudo groupdel guest 
+cat /etc/group
+su wilmarian
+sudo userdel -r wilmarian
+cat /etc/group
+date
